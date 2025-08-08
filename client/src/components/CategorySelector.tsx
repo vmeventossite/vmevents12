@@ -1,0 +1,86 @@
+import React, { useState, useEffect } from 'react';
+import { motion } from 'framer-motion';
+import { categoriesApi } from '@/lib/supabase-compat';
+import { Loader2 } from 'lucide-react';
+
+interface CategorySelectorProps {
+  activeCategory: string | null;
+  onSelectCategory: (category: string) => void;
+}
+
+const CategorySelector: React.FC<CategorySelectorProps> = ({ activeCategory, onSelectCategory }) => {
+  const [categories, setCategories] = useState<string[]>([]);
+  const [isLoading, setIsLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    const fetchCategories = async () => {
+      setIsLoading(true);
+      try {
+        const data: any[] = await categoriesApi.getAll();
+        
+        const categoryNames = data.map(category => category.name);
+        setCategories(categoryNames);
+        
+        if (categoryNames.length > 0 && !activeCategory) {
+          onSelectCategory(categoryNames[0]);
+        }
+      } catch (err: any) {
+        console.error('Unexpected error:', err);
+        setError('Erro inesperado ao carregar categorias: ' + err.message);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    fetchCategories();
+  }, [activeCategory, onSelectCategory]);
+
+  if (isLoading) {
+    return (
+      <div className="flex justify-center py-4">
+        <Loader2 className="w-6 h-6 text-white animate-spin" />
+      </div>
+    );
+  }
+
+  if (error) {
+    return (
+      <div className="text-center text-white py-4">
+        <p>{error}</p>
+      </div>
+    );
+  }
+
+  if (categories.length === 0) {
+    return (
+      <div className="text-center text-white py-4">
+        <p>Nenhuma categoria encontrada</p>
+      </div>
+    );
+  }
+
+  return (
+    <div className="mb-6 overflow-x-auto pb-2 -mx-4 px-4">
+      <div className="flex space-x-2 min-w-max">
+        {categories.map((category) => (
+          <motion.button
+            key={category}
+            className={`py-2 px-4 rounded-full text-sm font-medium whitespace-nowrap ${
+              activeCategory === category
+                ? "bg-purple-dark text-white"
+                : "bg-gray-700 text-gray-200"
+            }`}
+            onClick={() => onSelectCategory(category)}
+            whileHover={{ scale: 1.05 }}
+            whileTap={{ scale: 0.95 }}
+          >
+            {category}
+          </motion.button>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export default CategorySelector;

@@ -1,0 +1,394 @@
+{
+  "categories": [
+    {
+      "name": "Pizzas Tradicionais",
+      "order_index": 0
+    },
+    {
+      "name": "Pizzas Especiais",
+      "order_index": 1
+    },
+    {
+      "name": "Pizzas Doces",
+      "order_index": 2
+    },
+    {
+      "name": "Esfihas",
+      "order_index": 3
+    },
+    {
+      "name": "Lanches",
+      "order_index": 4
+    },
+    {
+      "name": "Bebidas",
+      "order_index": 5
+    },
+    {
+      "name": "Sobremesas",
+      "order_index": 6
+    }
+  ],
+  "products": [
+    {
+      "name": "Pizza Margherita",
+      "price": 28.90,
+      "category_id": 1,
+      "is_paused": false,
+      "order_index": 0
+    },
+    {
+      "name": "Pizza Calabresa",
+      "price": 32.90,
+      "category_id": 1,
+      "is_paused": false,
+      "order_index": 1
+    },
+    {
+      "name": "Pizza Portuguesa",
+      "price": 35.90,
+      "category_id": 1,
+      "is_paused": false,
+      "order_index": 2
+    },
+    {
+      "name": "Pizza Napolitana",
+      "price": 33.90,
+      "category_id": 1,
+      "is_paused": false,
+      "order_index": 3
+    },
+    {
+      "name": "Pizza Mussarela",
+      "price": 30.90,
+      "category_id": 1,
+      "is_paused": false,
+      "order_index": 4
+    },
+    {
+      "name": "Pizza Pepperoni",
+      "price": 36.90,
+      "category_id": 1,
+      "is_paused": false,
+      "order_index": 5
+    },
+    {
+      "name": "Pizza 4 Queijos",
+      "price": 38.90,
+      "category_id": 2,
+      "is_paused": false,
+      "order_index": 0
+    },
+    {
+      "name": "Pizza Frango Catupiry",
+      "price": 36.90,
+      "category_id": 2,
+      "is_paused": false,
+      "order_index": 1
+    },
+    {
+      "name": "Pizza Bacon",
+      "price": 39.90,
+      "category_id": 2,
+      "is_paused": false,
+      "order_index": 2
+    },
+    {
+      "name": "Pizza Camarão",
+      "price": 45.90,
+      "category_id": 2,
+      "is_paused": false,
+      "order_index": 3
+    },
+    {
+      "name": "Pizza Salmão",
+      "price": 48.90,
+      "category_id": 2,
+      "is_paused": false,
+      "order_index": 4
+    },
+    {
+      "name": "Pizza Vegetariana",
+      "price": 34.90,
+      "category_id": 2,
+      "is_paused": false,
+      "order_index": 5
+    },
+    {
+      "name": "Pizza Chocolate",
+      "price": 32.90,
+      "category_id": 3,
+      "is_paused": false,
+      "order_index": 0
+    },
+    {
+      "name": "Pizza Brigadeiro",
+      "price": 35.90,
+      "category_id": 3,
+      "is_paused": false,
+      "order_index": 1
+    },
+    {
+      "name": "Pizza Banana Canela",
+      "price": 33.90,
+      "category_id": 3,
+      "is_paused": false,
+      "order_index": 2
+    },
+    {
+      "name": "Pizza Romeu e Julieta",
+      "price": 36.90,
+      "category_id": 3,
+      "is_paused": false,
+      "order_index": 3
+    },
+    {
+      "name": "Esfiha Carne",
+      "price": 4.50,
+      "category_id": 4,
+      "is_paused": false,
+      "order_index": 0
+    },
+    {
+      "name": "Esfiha Frango",
+      "price": 4.50,
+      "category_id": 4,
+      "is_paused": false,
+      "order_index": 1
+    },
+    {
+      "name": "Esfiha Calabresa",
+      "price": 4.50,
+      "category_id": 4,
+      "is_paused": false,
+      "order_index": 2
+    },
+    {
+      "name": "Esfiha Queijo",
+      "price": 4.00,
+      "category_id": 4,
+      "is_paused": false,
+      "order_index": 3
+    },
+    {
+      "name": "Esfiha Atum",
+      "price": 5.50,
+      "category_id": 4,
+      "is_paused": false,
+      "order_index": 4
+    },
+    {
+      "name": "X-Burguer",
+      "price": 18.90,
+      "category_id": 5,
+      "is_paused": false,
+      "order_index": 0
+    },
+    {
+      "name": "X-Salada",
+      "price": 21.90,
+      "category_id": 5,
+      "is_paused": false,
+      "order_index": 1
+    },
+    {
+      "name": "X-Bacon",
+      "price": 24.90,
+      "category_id": 5,
+      "is_paused": false,
+      "order_index": 2
+    },
+    {
+      "name": "X-Tudo",
+      "price": 28.90,
+      "category_id": 5,
+      "is_paused": false,
+      "order_index": 3
+    },
+    {
+      "name": "Cachorro Quente",
+      "price": 15.90,
+      "category_id": 5,
+      "is_paused": false,
+      "order_index": 4
+    },
+    {
+      "name": "Coca-Cola 2L",
+      "price": 9.50,
+      "category_id": 6,
+      "is_paused": false,
+      "order_index": 0
+    },
+    {
+      "name": "Coca-Cola Lata",
+      "price": 4.50,
+      "category_id": 6,
+      "is_paused": false,
+      "order_index": 1
+    },
+    {
+      "name": "Guaraná Antarctica 2L",
+      "price": 8.90,
+      "category_id": 6,
+      "is_paused": false,
+      "order_index": 2
+    },
+    {
+      "name": "Fanta Laranja 2L",
+      "price": 8.50,
+      "category_id": 6,
+      "is_paused": false,
+      "order_index": 3
+    },
+    {
+      "name": "Água Mineral",
+      "price": 3.00,
+      "category_id": 6,
+      "is_paused": false,
+      "order_index": 4
+    },
+    {
+      "name": "Suco de Laranja",
+      "price": 7.50,
+      "category_id": 6,
+      "is_paused": false,
+      "order_index": 5
+    },
+    {
+      "name": "Pudim de Leite",
+      "price": 12.90,
+      "category_id": 7,
+      "is_paused": false,
+      "order_index": 0
+    },
+    {
+      "name": "Brigadeiro de Colher",
+      "price": 8.90,
+      "category_id": 7,
+      "is_paused": false,
+      "order_index": 1
+    },
+    {
+      "name": "Sorvete Açaí 500ml",
+      "price": 15.90,
+      "category_id": 7,
+      "is_paused": false,
+      "order_index": 2
+    },
+    {
+      "name": "Torta de Chocolate",
+      "price": 14.90,
+      "category_id": 7,
+      "is_paused": false,
+      "order_index": 3
+    }
+  ],
+  "bairros": [
+    {
+      "nome": "Centro",
+      "taxa": 5.00,
+      "order_index": 0
+    },
+    {
+      "nome": "Vila Nova",
+      "taxa": 6.50,
+      "order_index": 1
+    },
+    {
+      "nome": "Jardim América",
+      "taxa": 7.00,
+      "order_index": 2
+    },
+    {
+      "nome": "Bairro Alto",
+      "taxa": 8.50,
+      "order_index": 3
+    },
+    {
+      "nome": "Zona Sul",
+      "taxa": 9.00,
+      "order_index": 4
+    },
+    {
+      "nome": "Vila Industrial",
+      "taxa": 7.50,
+      "order_index": 5
+    },
+    {
+      "nome": "Jardim Europa",
+      "taxa": 10.00,
+      "order_index": 6
+    },
+    {
+      "nome": "Cidade Nova",
+      "taxa": 6.00,
+      "order_index": 7
+    },
+    {
+      "nome": "Parque das Flores",
+      "taxa": 8.00,
+      "order_index": 8
+    },
+    {
+      "nome": "Vila São José",
+      "taxa": 7.00,
+      "order_index": 9
+    }
+  ],
+  "pedidos": [
+    {
+      "codigo_pedido": "PED001",
+      "cliente_nome": "João Silva",
+      "cliente_endereco": "Rua das Flores, 123",
+      "cliente_numero": "123",
+      "cliente_complemento": "Apto 45",
+      "cliente_referencia": "Próximo ao mercado",
+      "cliente_bairro": "Centro",
+      "taxa_entrega": 5.00,
+      "cliente_whatsapp": "11999887766",
+      "forma_pagamento": "Dinheiro",
+      "troco": 50.00,
+      "observacao": "Pizza bem assada",
+      "itens": [{"id": 1, "name": "Pizza Margherita", "quantity": 2, "price": 28.90}],
+      "total": 62.80,
+      "status": "preparando",
+      "discount_amount": 0
+    },
+    {
+      "codigo_pedido": "PED002",
+      "cliente_nome": "Maria Santos",
+      "cliente_endereco": "Av. Principal, 456",
+      "cliente_numero": "456",
+      "cliente_complemento": "",
+      "cliente_referencia": "Casa azul",
+      "cliente_bairro": "Vila Nova",
+      "taxa_entrega": 6.50,
+      "cliente_whatsapp": "11988776655",
+      "forma_pagamento": "Cartão",
+      "troco": 0,
+      "observacao": "",
+      "itens": [{"id": 7, "name": "Pizza 4 Queijos", "quantity": 1, "price": 38.90}, {"id": 26, "name": "Coca-Cola 2L", "quantity": 1, "price": 9.50}],
+      "total": 54.90,
+      "status": "pendente",
+      "discount_amount": 0
+    },
+    {
+      "codigo_pedido": "PED003",
+      "cliente_nome": "Pedro Oliveira",
+      "cliente_endereco": "Rua do Comércio, 789",
+      "cliente_numero": "789",
+      "cliente_complemento": "Fundos",
+      "cliente_referencia": "Próximo à padaria",
+      "cliente_bairro": "Jardim América",
+      "taxa_entrega": 7.00,
+      "cliente_whatsapp": "11977665544",
+      "forma_pagamento": "Pix",
+      "troco": 0,
+      "observacao": "Entregar após 19h",
+      "itens": [{"id": 22, "name": "X-Burguer", "quantity": 2, "price": 18.90}, {"id": 31, "name": "Pudim de Leite", "quantity": 1, "price": 12.90}],
+      "total": 57.70,
+      "status": "entregue",
+      "discount_amount": 0
+    }
+  ]
+}
