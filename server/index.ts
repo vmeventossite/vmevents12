@@ -1,6 +1,7 @@
 import express, { type Request, Response, NextFunction } from "express";
 import { registerRoutes } from "./routes-simple";
 import { setupVite, serveStatic, log } from "./vite";
+import { setupEnvironment } from "./env-setup";
 
 const app = express();
 app.use(express.json());
@@ -37,6 +38,12 @@ app.use((req, res, next) => {
 });
 
 (async () => {
+  // Setup environment variables
+  const envReady = setupEnvironment();
+  if (!envReady && process.env.NODE_ENV === 'production') {
+    console.error('⚠️ Environment setup failed in production');
+  }
+
   const server = await registerRoutes(app);
 
   app.use((err: any, _req: Request, res: Response, _next: NextFunction) => {

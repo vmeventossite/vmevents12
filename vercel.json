@@ -24,6 +24,8 @@
     }
   ],
   "env": {
-    "NODE_ENV": "production"
+    "NODE_ENV": "production",
+    "SUPABASE_URL": "https://hvzakrcovgfexqmrfinl.supabase.co",
+    "VITE_SUPABASE_URL": "https://hvzakrcovgfexqmrfinl.supabase.co"
   }
 }
